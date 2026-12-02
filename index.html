@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mogorosi Durban ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #270817;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 22px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero {
+    background: radial-gradient(circle at top, #ff668e, #9e174d 50%, #260817);
+}
+
+h1 {
+    font-size: clamp(35px, 9vw, 55px);
+    margin: 20px 0;
+    text-shadow: 0 0 20px #ff9ab7;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #ffc4d5;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 580px;
+    margin: 12px auto;
+}
+
+.heart {
+    font-size: 75px;
+    animation: heartbeat 1.2s infinite;
+}
+
+button {
+    background: #fff0f5;
+    color: #a10d46;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 22px;
+    box-shadow: 0 0 20px #ff91b4;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+}
+
+.cinema {
+    background: linear-gradient(160deg, #170817, #76103c, #250817);
+}
+
+.scene {
+    width: min(100%, 440px);
+    height: 300px;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+    background:
+      radial-gradient(circle at 50% 45%, #ffb6cb 0%, transparent 8%),
+      radial-gradient(circle at 50% 45%, #a62d64 0%, #35102e 45%, #100615 100%);
+    box-shadow: 0 0 35px #ed6597;
+    animation: glow 4s infinite alternate;
+}
+
+.moon {
+    position: absolute;
+    top: 35px;
+    right: 55px;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #ffe4ed;
+    box-shadow: 0 0 35px #fff;
+}
+
+.scene-text {
+    position: absolute;
+    width: 100%;
+    top: 42%;
+    font-size: 25px;
+    font-style: italic;
+    color: white;
+    text-shadow: 0 0 15px #ff6b9e;
+}
+
+.rose {
+    position: absolute;
+    font-size: 43px;
+    animation: floatRose 5s ease-in-out infinite alternate;
+}
+
+.r1 { left: 12%; bottom: 20px; }
+.r2 { right: 12%; bottom: 30px; animation-delay: 1s; }
+.r3 { left: 45%; top: 18px; animation-delay: 2s; }
+
+.love-letter {
+    background: linear-gradient(145deg, #7c123c, #e13e78, #5b0d31);
+}
+
+.letter {
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.3);
+    padding: 30px 22px;
+    border-radius: 25px;
+    max-width: 600px;
+    box-shadow: 0 0 35px rgba(255,100,160,.3);
+}
+
+.surprise {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1.5s ease;
+}
+
+.final {
+    background: radial-gradient(circle, #a31950, #210613);
+}
+
+.small {
+    font-size: 14px;
+    color: #ffd2e0;
+    margin-top: 25px;
+}
+
+.floating {
+    position: fixed;
+    bottom: -40px;
+    z-index: 5;
+    pointer-events: none;
+    animation: rise linear forwards;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes glow {
+    to { box-shadow: 0 0 55px #ff7eae; }
+}
+
+@keyframes floatRose {
+    to { transform: translateY(-20px) rotate(12deg); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<section class="hero">
+    <div class="heart">❤️</div>
+
+    <p>A little surprise for someone very special...</p>
+
+    <h1>Mogorosi Durban</h1>
+
+    <h2>My Favourite Person ❤️</h2>
+
+    <p>
+      There are a million things I could say,
+      but the most important one is that
+      I LOVE YOU.
+    </p>
+
+    <button onclick="document.getElementById('cinema').scrollIntoView({behavior:'smooth'})">
+      Begin Your Surprise 💌
+    </button>
+</section>
+
+<!-- CINEMATIC SCENE -->
+<section class="cinema" id="cinema">
+    <h2>A Little Love Story 🌹</h2>
+
+    <div class="scene">
+        <div class="moon"></div>
+        <div class="rose r1">🌹</div>
+        <div class="rose r2">🌹</div>
+        <div class="rose r3">✨</div>
+
+        <div class="scene-text">
+            You are my favourite story ❤️
+        </div>
+    </div>
+
+    <p>
+      If love were a movie, you would be
+      my favourite scene, my favourite chapter
+      and the ending I would never want to reach.
+    </p>
+
+    <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+      Read Your Love Letter 💕
+    </button>
+</section>
+
+<!-- LOVE LETTER -->
+<section class="love-letter" id="letter">
+    <div class="letter">
+        <div class="heart">💗</div>
+
+        <h2>Dear Mogorosi,</h2>
+
+        <p>
+          I don't think you fully understand how much
+          you mean to me. You have a special place
+          in my heart that nobody else can ever take.
+        </p>
+
+        <p>
+          I love your presence, your voice, your smile,
+          your personality and even the little things
+          you probably don't realise I notice.
+        </p>
+
+        <p>
+          I may not always find the perfect words,
+          but please never doubt my feelings for you.
+          I am grateful to have you in my life.
+        </p>
+
+        <p>
+          I don't promise that every day will be perfect.
+          But I promise that my love for you is genuine.
+        </p>
+
+        <button onclick="revealLove()">
+          One More Secret... ❤️
+        </button>
+
+        <div class="surprise" id="surprise">
+            <h2>MY DEAREST MOGOROSI ❤️</h2>
+
+            <p>
+              I LOVE YOU MORE THAN WORDS CAN EXPLAIN.
+              If I could make one wish, it would be
+              to keep making beautiful memories with you.
+            </p>
+
+            <p>
+              You are loved, appreciated, wanted
+              and cherished. Never forget that.
+            </p>
+
+            <h2>YOU ARE MY PERSON. 💍</h2>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section class="final">
+    <div class="heart">❤️</div>
+
+    <h1>Always You.</h1>
+
+    <p>
+      Out of all the people in this world,
+      my heart found you.
+    </p>
+
+    <p>
+      And if life gave me another chance,
+      I would still want it to be you.
+    </p>
+
+    <h2>Forever Yours, Nametso 💋</h2>
+
+    <p class="small">
+      Made with endless love, just for Mogorosi Durban.
+    </p>
+
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})">
+      Read It Again ❤️
+    </button>
+</section>
+
+<script>
+function revealLove() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "floating";
+    heart.innerHTML = ["❤️","💕","💗","💖","🌹"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (18 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
